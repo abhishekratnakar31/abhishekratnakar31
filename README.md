@@ -73,66 +73,56 @@ I believe in staying curious, building things, making mistakes, and pretending e
 <!-- 6. FEATURED PROJECTS -->
 ## 🚀 Featured Projects
 
-### 🤖 AI, ML & Intelligent Systems
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/abhishekratnakar31/college-chatbot">
+        <img src="./assets/academia-ai.png" width="100%" alt="AcademiaAI" />
+      </a>
+      <br/>
+      <strong><a href="https://github.com/abhishekratnakar31/college-chatbot">AcademiaAI</a></strong>
+      <br/>
+      <sub>Intelligent College Intelligence Engine • Next.js, Fastify & Qdrant RAG</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/abhishekratnakar31/Content-humanizer">
+        <img src="./assets/content-humanizer.png" width="100%" alt="Content Humanizer" />
+      </a>
+      <br/>
+      <strong><a href="https://github.com/abhishekratnakar31/Content-humanizer">Content Humanizer</a></strong>
+      <br/>
+      <sub>11-Agent B2B SaaS Pipeline • TypeScript, Firebase & Cloud Functions</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/abhishekratnakar31/Google-Calendar-Sync">
+        <img src="./assets/google-calender-sync.png" width="100%" alt="Google Calendar Sync" />
+      </a>
+      <br/>
+      <strong><a href="https://github.com/abhishekratnakar31/Google-Calendar-Sync">Google Calendar Sync</a></strong>
+      <br/>
+      <sub>Automated Event Management • JavaScript, OAuth 2.0 & Google APIs</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/abhishekratnakar31/ASL-Generator-recognition-system">
+        <img src="./assets/ASL.png" width="100%" alt="SignPulse ASL" />
+      </a>
+      <br/>
+      <strong><a href="https://github.com/abhishekratnakar31/ASL-Generator-recognition-system">SignPulse (ASL)</a></strong>
+      <br/>
+      <sub>Multimodal ASL Gesture Recognition • Python, PyTorch, FastAPI & Gradio</sub>
+    </td>
+  </tr>
+</table>
 
-<div align="center">
-  <a href="https://github.com/abhishekratnakar31/AI_Revenue_Recovery_">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=abhishekratnakar31&repo=AI_Revenue_Recovery_&theme=tokyonight&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=7c3aed" alt="RecoverAI" />
-  </a>
-  <a href="https://github.com/abhishekratnakar31/college-chatbot">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=abhishekratnakar31&repo=college-chatbot&theme=tokyonight&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=7c3aed" alt="AcademiaAI" />
-  </a>
-  <a href="https://github.com/abhishekratnakar31/Content-humanizer">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=abhishekratnakar31&repo=Content-humanizer&theme=tokyonight&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=7c3aed" alt="Content Humanizer" />
-  </a>
-  <a href="https://github.com/abhishekratnakar31/ASL-Generator-recognition-system">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=abhishekratnakar31&repo=ASL-Generator-recognition-system&theme=tokyonight&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=7c3aed" alt="SignPulse ASL" />
-  </a>
-  <a href="https://github.com/abhishekratnakar31/voice-agent">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=abhishekratnakar31&repo=voice-agent&theme=tokyonight&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=7c3aed" alt="Voice AI Agent" />
-  </a>
-  <a href="https://github.com/abhishekratnakar31/btc-predictor">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=abhishekratnakar31&repo=btc-predictor&theme=tokyonight&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=7c3aed" alt="Bitcoin Forecaster" />
-  </a>
-</div>
-
-### ⚙️ Backend, Real-Time & Web3
-
-<div align="center">
-  <a href="https://github.com/abhishekratnakar31/finance-dashboard-backend">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=abhishekratnakar31&repo=finance-dashboard-backend&theme=tokyonight&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=7c3aed" alt="Finance Dashboard API" />
-  </a>
-  <a href="https://github.com/abhishekratnakar31/geotracker">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=abhishekratnakar31&repo=geotracker&theme=tokyonight&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=7c3aed" alt="Real-Time Geo-Sync" />
-  </a>
-  <a href="https://github.com/abhishekratnakar31/MilkTracker">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=abhishekratnakar31&repo=MilkTracker&theme=tokyonight&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=7c3aed" alt="MilkTracker" />
-  </a>
-  <a href="https://github.com/abhishekratnakar31/Google-Calendar-Sync">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=abhishekratnakar31&repo=Google-Calendar-Sync&theme=tokyonight&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=7c3aed" alt="Google Calendar Sync" />
-  </a>
-</div>
-
-<details>
-<summary><b>📂 More Projects & UI Work</b></summary>
 <br/>
 
 <div align="center">
-  <a href="https://github.com/abhishekratnakar31/Ratnakar-Portfolio">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=abhishekratnakar31&repo=Ratnakar-Portfolio&theme=tokyonight&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=7c3aed" alt="Ratnakar Portfolio" />
-  </a>
-  <a href="https://github.com/abhishekratnakar31/miniGameDashboard">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=abhishekratnakar31&repo=miniGameDashboard&theme=tokyonight&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=7c3aed" alt="MiniGame Dashboard" />
-  </a>
-  <a href="https://github.com/abhishekratnakar31/recursive-grid">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=abhishekratnakar31&repo=recursive-grid&theme=tokyonight&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=7c3aed" alt="Recursive Grid" />
-  </a>
-  <a href="https://github.com/abhishekratnakar31/Journal-Generator">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=abhishekratnakar31&repo=Journal-Generator&theme=tokyonight&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=7c3aed" alt="Journal Generator" />
+  <a href="https://github.com/abhishekratnakar31?tab=repositories" target="_blank">
+    <img src="https://img.shields.io/badge/Explore_All_Repositories_%E2%86%92-1f6feb?style=for-the-badge&logo=github&logoColor=white" alt="Explore All Repositories" />
   </a>
 </div>
-
-</details>
 
 ---
 
