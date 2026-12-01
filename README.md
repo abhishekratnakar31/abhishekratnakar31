@@ -1,77 +1,59 @@
 <!-- GitHub Profile README for Abhishek Ratnakar -->
+
+<!-- 1. TOP GIF BANNER -->
 <div align="center">
+  <img src="./assets/banner.gif" width="100%" alt="Header Banner GIF" />
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:7c3aed&height=260&section=header&text=Abhishek%20Ratnakar&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20%E2%80%A2%20Backend%20%26%20API%20Architect%20%E2%80%A2%20AI%20Systems%20Builder&descAlignY=60&descSize=18" width="100%" />
+<!-- 2. MOTIVATIONAL QUOTE -->
+<div align="center">
+  <br/>
+  <blockquote>
+    <em>"Code is never finished, it only gets better. Everything built here is driven by curiosity, persistence, and shipping real systems."</em>
+  </blockquote>
+</div>
 
-<p>
+---
+
+<!-- 3. PHOTO + ABOUT ME (SIDE-BY-SIDE WRAP LIKE REFERENCE) -->
+<img src="./assets/avatar.png" align="left" width="250" alt="Abhishek Ratnakar" />
+
+### Who Am I?
+
+I'm **Abhishek Ratnakar** — a **Full Stack & AI Systems Engineer** focused on building production-grade backend architectures, intelligent LLM/ML pipelines, and responsive web applications.
+
+My work spans from **calibrated ML revenue recovery engines** and **multi-agent RAG systems** to **sub-100ms real-time map synchronization** and **decentralized Web3 supply chain apps**. I enjoy taking complex engineering problems from system design and API architecture all the way to clean, functional interfaces and deployment.
+
+Whether it's designing high-throughput REST APIs with **Fastify & FastAPI**, orchestrating **vector search with Qdrant**, or building **full-stack TypeScript & Python applications**, I'm constantly learning, experimenting, and shipping end-to-end solutions.
+
+<br clear="left" />
+
+---
+
+<!-- 4. SOCIAL LINKS -->
+<div align="center">
+  <p><strong>Let's Connect</strong></p>
+  <a href="https://github.com/abhishekratnakar31" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
   <a href="https://linkedin.com/in/abhishek-ratnakar-668625322/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ratnakarabhishek36@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
-  <a href="https://github.com/abhishekratnakar31" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
-
-<p>
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Full+Stack+%26+Backend+Engineer;AI%2FML+%26+RAG+Systems+Builder;High-Throughput+API+Architect;Real-Time+%26+Web3+Developer" alt="Typing SVG" />
-</p>
-
 </div>
 
 ---
 
-## 👋 About Me
-
-I'm a **Full Stack & AI Systems Engineer** focused on building production-grade backend architectures, intelligent LLM/ML pipelines, and responsive web applications. From **calibrated ML revenue recovery engines** and **multi-agent pipelines** to **sub-100ms real-time sync** and **decentralized supply chain apps**, I enjoy taking complex systems from architecture to deployment.
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h4 align="center">⚙️ Backend & APIs</h4>
-      <ul>
-        <li>Scalable REST APIs (Fastify, Express, FastAPI)</li>
-        <li>JWT Auth, Google OAuth & RBAC</li>
-        <li>Zod validation & OpenAPI/Swagger</li>
-        <li>Prisma, PostgreSQL & Jest testing</li>
-      </ul>
-    </td>
-    <td width="33%" valign="top">
-      <h4 align="center">🧠 AI, ML & Agents</h4>
-      <ul>
-        <li>Multi-agent & RAG pipelines (Qdrant)</li>
-        <li>Voice AI (Llama-3.3-70B & Whisper)</li>
-        <li>Multimodal CV & PyTorch models</li>
-        <li>Quantitative & probabilistic modeling</li>
-      </ul>
-    </td>
-    <td width="33%" valign="top">
-      <h4 align="center">🌐 Full-Stack & Real-Time</h4>
-      <ul>
-        <li>Next.js, React & Tailwind CSS</li>
-        <li>Sub-100ms WebSocket map sync</li>
-        <li>Firebase & Cloud Functions SaaS</li>
-        <li>Smart contracts (Flare Coston2)</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
----
-
-## 🛠️ Tech Stack
+<!-- 5. TECH STACK & TECHNOLOGIES USED -->
+## 🛠️ Tech Stack & Technologies
 
 <div align="center">
-
-**Core Stack**
 
 <img src="https://skillicons.dev/icons?i=ts,py,js,nodejs,fastapi,express,nextjs,react,tailwind,postgres,prisma,firebase,pytorch,docker,git&perline=8" />
 
 <br/><br/>
-
-**Specialized Frameworks, Databases & Tools**
 
 ![Fastify](https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white)
 ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logoColor=white)
@@ -88,6 +70,7 @@ I'm a **Full Stack & AI Systems Engineer** focused on building production-grade 
 
 ---
 
+<!-- 6. FEATURED PROJECTS -->
 ## 🚀 Featured Projects
 
 ### 🤖 AI, ML & Intelligent Systems
@@ -125,6 +108,7 @@ I'm a **Full Stack & AI Systems Engineer** focused on building production-grade 
 
 ---
 
+<!-- 7. GITHUB ANALYTICS -->
 ## 📊 GitHub Analytics
 
 <div align="center">
@@ -137,29 +121,5 @@ I'm a **Full Stack & AI Systems Engineer** focused on building production-grade 
 <p>
   <img src="https://streak-stats.demolab.com/?user=abhishekratnakar31&theme=tokyonight&hide_border=true&background=0d1117" alt="Streak Stats" />
 </p>
-
-</div>
-
----
-
-<div align="center">
-
-### 🤝 Let's Connect
-
-<p>
-  <a href="https://github.com/abhishekratnakar31" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/abhishek-ratnakar-668625322/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ratnakarabhishek36@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:7c3aed&height=110&section=footer" width="100%" />
-
-<sub>Building scalable systems & intelligent applications, one commit at a time.</sub>
 
 </div>
