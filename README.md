@@ -1,157 +1,165 @@
 <!-- GitHub Profile README for Abhishek Ratnakar -->
-<h1 align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=300&section=header&text=Abhishek%20Ratnakar&fontSize=90&animation=fadeIn&fontAlignY=35" />
-</h1>
+<div align="center">
 
-<h3 align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:7c3aed&height=260&section=header&text=Abhishek%20Ratnakar&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20%E2%80%A2%20Backend%20%26%20API%20Architect%20%E2%80%A2%20AI%20Systems%20Builder&descAlignY=60&descSize=18" width="100%" />
+
+<p>
   <a href="https://linkedin.com/in/abhishek-ratnakar-668625322/" target="_blank">
-    <img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ratnakarabhishek36@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/gmail-%23D14836.svg?&style=for-the-badge&logo=gmail&logoColor=white" alt="gmail" />
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
-</h3>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=27&pause=1000&color=58A6FF&center=true&vCenter=true&width=435&lines=Full+Stack+Developer;Backend+Engineer;API+Architect;AI+Systems+Builder" alt="Typing SVG" />
+  <a href="https://github.com/abhishekratnakar31" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
 </p>
+
+<p>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Full+Stack+%26+Backend+Engineer;AI%2FML+%26+RAG+Systems+Builder;High-Throughput+API+Architect;Real-Time+%26+Web3+Developer" alt="Typing SVG" />
+</p>
+
+</div>
 
 ---
 
-## About Me
+## 👋 About Me
 
-I am a Full Stack Developer with a strong focus on backend systems, API development, and building intelligent applications. I specialize in creating scalable server architectures, implementing secure authentication systems, designing efficient databases, and integrating modern AI technologies.
+I'm a **Full Stack & AI Systems Engineer** focused on building production-grade backend architectures, intelligent LLM/ML pipelines, and responsive web applications. From **calibrated ML revenue recovery engines** and **multi-agent pipelines** to **sub-100ms real-time sync** and **decentralized supply chain apps**, I enjoy taking complex systems from architecture to deployment.
 
-My professional journey involves building production-ready applications that combine robust backend logic with clean, functional frontend interfaces. I have hands-on experience with REST API design, database optimization, and AI-powered features like RAG systems.
-
-### What I'm Working On
-
-- Building scalable backend architectures
-- Developing AI-powered applications using RAG
-- System design and API architecture
-- End-to-end full stack development
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4 align="center">⚙️ Backend & APIs</h4>
+      <ul>
+        <li>Scalable REST APIs (Fastify, Express, FastAPI)</li>
+        <li>JWT Auth, Google OAuth & RBAC</li>
+        <li>Zod validation & OpenAPI/Swagger</li>
+        <li>Prisma, PostgreSQL & Jest testing</li>
+      </ul>
+    </td>
+    <td width="33%" valign="top">
+      <h4 align="center">🧠 AI, ML & Agents</h4>
+      <ul>
+        <li>Multi-agent & RAG pipelines (Qdrant)</li>
+        <li>Voice AI (Llama-3.3-70B & Whisper)</li>
+        <li>Multimodal CV & PyTorch models</li>
+        <li>Quantitative & probabilistic modeling</li>
+      </ul>
+    </td>
+    <td width="33%" valign="top">
+      <h4 align="center">🌐 Full-Stack & Real-Time</h4>
+      <ul>
+        <li>Next.js, React & Tailwind CSS</li>
+        <li>Sub-100ms WebSocket map sync</li>
+        <li>Firebase & Cloud Functions SaaS</li>
+        <li>Smart contracts (Flare Coston2)</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## Tech Stack
+## 🛠️ Tech Stack
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=js,ts,nodejs,express,react,nextjs,postgres,supabase,docker" />
-</p>
+<div align="center">
 
-### Languages
-![JavaScript](https://skillicons.dev/icons?i=javascript)
-![TypeScript](https://skillicons.dev/icons?i=typescript)
-![SQL](https://skillicons.dev/icons?i=postgresql)
+**Core Stack**
 
-### Backend & APIs
-![Node.js](https://skillicons.dev/icons?i=nodejs)
-![Express](https://skillicons.dev/icons?i=express)
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
-![Zod](https://img.shields.io/badge/Zod-2F1B4D?style=for-the-badge&logo=zod)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
+<img src="https://skillicons.dev/icons?i=ts,py,js,nodejs,fastapi,express,nextjs,react,tailwind,postgres,prisma,firebase,pytorch,docker,git&perline=8" />
 
-### Frontend
-![Next.js](https://skillicons.dev/icons?i=nextjs)
-![React](https://skillicons.dev/icons?i=react)
-![HTML5](https://skillicons.dev/icons?i=html)
-![CSS3](https://skillicons.dev/icons?i=css)
-![Tailwind](https://skillicons.dev/icons?i=tailwind)
+<br/><br/>
 
-### Databases
-![PostgreSQL](https://skillicons.dev/icons?i=postgresql)
+**Specialized Frameworks, Databases & Tools**
+
+![Fastify](https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=black)
-![Qdrant](https://img.shields.io/badge/Qdrant-0059C9?style=for-the-badge&logoColor=white)
-
-### AI & Data Systems
-- RAG Systems
-- Document Chunking
-- Embeddings
-- Semantic Search
-- Vector Databases
-
-### Testing & DevOps
-![Jest](https://skillicons.dev/icons?i=jest)
-![Docker](https://skillicons.dev/icons?i=docker)
-![Git](https://skillicons.dev/icons?i=git)
+![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![Zod](https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
+</div>
+
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
+
+### 🤖 AI, ML & Intelligent Systems
+
+| Project | What It Does | Tech Stack |
+|---|---|---|
+| [**RecoverAI**](https://github.com/abhishekratnakar31/AI_Revenue_Recovery_) | Autonomous AI revenue recovery & observability platform using calibrated ML models, Expected Net Value (ENV) optimization, and A/B evaluation | `Python` `FastAPI` `Next.js` `TypeScript` `PostgreSQL` `Docker` |
+| [**AcademiaAI**](https://github.com/abhishekratnakar31/college-chatbot) | Intelligent college intelligence engine powered by RAG, vector search, and a high-performance TypeScript API | `Next.js 16` `Fastify 5` `Qdrant` `TypeScript` `Docker` |
+| [**Content Humanizer**](https://github.com/abhishekratnakar31/Content-humanizer) | B2B SaaS & API platform transforming AI text via an 11-agent sequential pipeline for structural disruption & voice synthesis | `TypeScript` `Firebase` `Cloud Functions` `Firestore` |
+| [**SignPulse (ASL)**](https://github.com/abhishekratnakar31/ASL-Generator-recognition-system) | Multimodal American Sign Language gesture recognition & vision-language prediction system | `Python` `PyTorch` `FastAPI` `Gradio` |
+| [**Voice AI Agent**](https://github.com/abhishekratnakar31/voice-agent) | Voice-controlled assistant with tool-based task management, persistent memory, and speech-to-speech interaction | `Python` `FastAPI` `Groq (Llama-3.3 & Whisper)` |
+| [**Bitcoin Forecaster**](https://github.com/abhishekratnakar31/btc-predictor) | AlphaI × Polaris Challenge solution predicting 95% BTC price confidence intervals via Student-t GBM & vectorized NumPy backtesting | `Python` `NumPy` `Streamlit` |
+
+### ⚙️ Backend, Real-Time & Web3
+
+| Project | What It Does | Tech Stack |
+|---|---|---|
+| [**Finance Dashboard API**](https://github.com/abhishekratnakar31/finance-dashboard-backend) | Scalable financial backend featuring JWT auth, Role-Based Access Control (`ADMIN`, `ANALYST`, `VIEWER`), and analytics summaries | `TypeScript` `Fastify` `Prisma` `PostgreSQL` `Jest` |
+| [**Real-Time Geo-Sync**](https://github.com/abhishekratnakar31/geotracker) | High-performance Master/Follower map synchronization engine with throttled 50ms polling and sub-100ms latency | `TypeScript` `WebSockets` `Node.js` |
+| [**MilkTracker**](https://github.com/abhishekratnakar31/MilkTracker) | Decentralized dairy supply chain tracking system deployed on Flare Network (Coston2 Testnet) for immutable batch verification | `Next.js` `TypeScript` `Solidity` `Flare Network` |
+| [**Google Calendar Sync**](https://github.com/abhishekratnakar31/Google-Calendar-Sync) | OAuth2-authenticated Google Calendar API integration for automated event management | `JavaScript` `Google APIs` `OAuth 2.0` |
+
+<details>
+<summary><b>📂 More Projects & UI Work</b></summary>
+<br/>
 
 | Project | Description | Tech Stack |
-|---------|-------------|------------|
-| [**Zero-Waste-Foodlink**](https://github.com/abhishekratnakar31/Zero-Waste-Foodlink) | Platform connecting food providers with organizations to reduce food waste | TypeScript, Node.js, REST APIs, PostgreSQL |
-| [**MilkTracker**](https://github.com/abhishekratnakar31/MilkTracker) | Backend system for tracking milk distribution and management | TypeScript, Express, PostgreSQL |
-| [**Google-Calendar-Sync**](https://github.com/abhishekratnakar31/Google-Calendar-Sync) | Google Calendar API integration for event management | JavaScript, OAuth, Google APIs |
-| [**miniGameDashboard**](https://github.com/abhishekratnakar31/miniGameDashboard) | Dashboard for tracking mini game statistics and metrics | JavaScript, Dashboard UI, CSS |
-| [**Ratnakar-Portfolio**](https://github.com/abhishekratnakar31/Ratnakar-Portfolio) | Personal portfolio showcasing projects and skills | Next.js, React, HTML, CSS |
-| [**Performly-Backend**](https://github.com/abhishekratnakar31/Performly-backend) | Backend fork for performance management system | Node.js, Express, PostgreSQL |
+|---|---|---|
+| [**Ratnakar Portfolio**](https://github.com/abhishekratnakar31/Ratnakar-Portfolio) | Personal developer portfolio showcasing projects and engineering work | `Next.js` `React` `CSS` |
+| [**MiniGame Dashboard**](https://github.com/abhishekratnakar31/miniGameDashboard) | Interactive dashboard for tracking mini-game statistics and metrics | `JavaScript` `HTML` `CSS` |
+| [**Recursive Grid**](https://github.com/abhishekratnakar31/recursive-grid) | Interactive recursive grid visualization built with TypeScript | `TypeScript` |
+| [**Journal Generator**](https://github.com/abhishekratnakar31/Journal-Generator) | Full-stack application with Python backend and modern frontend | `Python` `JavaScript` |
+
+</details>
 
 ---
 
-## Backend Systems Built
+## 📊 GitHub Analytics
 
-- JWT authentication system
-- Google OAuth integration
-- API validation with Zod
-- REST API architecture
-- Database-driven backend services
-- API documentation with Swagger/OpenAPI
-- Automated backend testing (Jest + Supertest)
+<div align="center">
 
-## AI Systems Built
-
-- Document chunking pipelines
-- Embedding generation
-- Vector search using Qdrant
-- RAG-based chatbot systems
-- Semantic search implementation
-
-## Frontend Work
-
-- Responsive UI design
-- Flexbox and CSS Grid layouts
-- Component styling
-- Dashboard development
-- Next.js pages
-
----
-
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=abhishekratnakar31&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=abhishekratnakar31&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
+<p>
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=abhishekratnakar31&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" height="170" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=abhishekratnakar31&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" height="170" />
 </p>
 
-<p align="center">
+<p>
   <img src="https://streak-stats.demolab.com/?user=abhishekratnakar31&theme=tokyonight&hide_border=true&background=0d1117" alt="Streak Stats" />
 </p>
 
+</div>
+
 ---
 
-## Connect
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/abhishekratnakar31">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+### 🤝 Let's Connect
+
+<p>
+  <a href="https://github.com/abhishekratnakar31" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="https://www.linkedin.com/in/abhishek-ratnakar-668625322/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <a href="https://www.linkedin.com/in/abhishek-ratnakar-668625322/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ratnakarabhishek36@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
 </p>
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:7c3aed&height=110&section=footer" width="100%" />
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
-</p>
+<sub>Building scalable systems & intelligent applications, one commit at a time.</sub>
 
-<p align="center">
-  <sub>Building scalable systems one commit at a time.</sub>
-</p>
+</div>
