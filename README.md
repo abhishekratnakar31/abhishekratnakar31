@@ -16,15 +16,15 @@
 ---
 
 <!-- 3. PHOTO + ABOUT ME (SIDE-BY-SIDE WRAP LIKE REFERENCE) -->
-<img src="./assets/avatar.png" align="left" width="250" alt="Abhishek Ratnakar" />
+<img src="./assets/spider-man-doodle.jpeg" align="left" width="250" alt="Abhishek Ratnakar" />
 
 ### Who Am I?
 
-I'm **Abhishek Ratnakar** — a **Full Stack & AI Systems Engineer** focused on building production-grade backend architectures, intelligent LLM/ML pipelines, and responsive web applications.
+I'm **Abhishek Ratnakar** — a curious mind with an unhealthy habit of overthinking things that probably don't need overthinking. I enjoy exploring technology, solving problems, experimenting with new ideas, and occasionally questioning why something works perfectly until I touch it.
 
-My work spans from **calibrated ML revenue recovery engines** and **multi-agent RAG systems** to **sub-100ms real-time map synchronization** and **decentralized Web3 supply chain apps**. I enjoy taking complex engineering problems from system design and API architecture all the way to clean, functional interfaces and deployment.
+I'm always eager to learn something new, challenge myself, and understand what's happening beneath the surface rather than just making things work. I appreciate clever solutions, clean code, good design, and the occasional victory over a bug that took three hours to fix but required one missing semicolon.
 
-Whether it's designing high-throughput REST APIs with **Fastify & FastAPI**, orchestrating **vector search with Qdrant**, or building **full-stack TypeScript & Python applications**, I'm constantly learning, experimenting, and shipping end-to-end solutions.
+I believe in staying curious, building things, making mistakes, and pretending every unexpected error was part of the learning process. **Still learning, still building, and still Googling things I probably should know by now.**
 
 <br clear="left" />
 
@@ -75,34 +75,62 @@ Whether it's designing high-throughput REST APIs with **Fastify & FastAPI**, orc
 
 ### 🤖 AI, ML & Intelligent Systems
 
-| Project | What It Does | Tech Stack |
-|---|---|---|
-| [**RecoverAI**](https://github.com/abhishekratnakar31/AI_Revenue_Recovery_) | Autonomous AI revenue recovery & observability platform using calibrated ML models, Expected Net Value (ENV) optimization, and A/B evaluation | `Python` `FastAPI` `Next.js` `TypeScript` `PostgreSQL` `Docker` |
-| [**AcademiaAI**](https://github.com/abhishekratnakar31/college-chatbot) | Intelligent college intelligence engine powered by RAG, vector search, and a high-performance TypeScript API | `Next.js 16` `Fastify 5` `Qdrant` `TypeScript` `Docker` |
-| [**Content Humanizer**](https://github.com/abhishekratnakar31/Content-humanizer) | B2B SaaS & API platform transforming AI text via an 11-agent sequential pipeline for structural disruption & voice synthesis | `TypeScript` `Firebase` `Cloud Functions` `Firestore` |
-| [**SignPulse (ASL)**](https://github.com/abhishekratnakar31/ASL-Generator-recognition-system) | Multimodal American Sign Language gesture recognition & vision-language prediction system | `Python` `PyTorch` `FastAPI` `Gradio` |
-| [**Voice AI Agent**](https://github.com/abhishekratnakar31/voice-agent) | Voice-controlled assistant with tool-based task management, persistent memory, and speech-to-speech interaction | `Python` `FastAPI` `Groq (Llama-3.3 & Whisper)` |
-| [**Bitcoin Forecaster**](https://github.com/abhishekratnakar31/btc-predictor) | AlphaI × Polaris Challenge solution predicting 95% BTC price confidence intervals via Student-t GBM & vectorized NumPy backtesting | `Python` `NumPy` `Streamlit` |
+<div align="center">
+  <a href="https://github.com/abhishekratnakar31/AI_Revenue_Recovery_">
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=abhishekratnakar31&repo=AI_Revenue_Recovery_&theme=tokyonight&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=7c3aed" alt="RecoverAI" />
+  </a>
+  <a href="https://github.com/abhishekratnakar31/college-chatbot">
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=abhishekratnakar31&repo=college-chatbot&theme=tokyonight&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=7c3aed" alt="AcademiaAI" />
+  </a>
+  <a href="https://github.com/abhishekratnakar31/Content-humanizer">
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=abhishekratnakar31&repo=Content-humanizer&theme=tokyonight&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=7c3aed" alt="Content Humanizer" />
+  </a>
+  <a href="https://github.com/abhishekratnakar31/ASL-Generator-recognition-system">
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=abhishekratnakar31&repo=ASL-Generator-recognition-system&theme=tokyonight&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=7c3aed" alt="SignPulse ASL" />
+  </a>
+  <a href="https://github.com/abhishekratnakar31/voice-agent">
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=abhishekratnakar31&repo=voice-agent&theme=tokyonight&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=7c3aed" alt="Voice AI Agent" />
+  </a>
+  <a href="https://github.com/abhishekratnakar31/btc-predictor">
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=abhishekratnakar31&repo=btc-predictor&theme=tokyonight&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=7c3aed" alt="Bitcoin Forecaster" />
+  </a>
+</div>
 
 ### ⚙️ Backend, Real-Time & Web3
 
-| Project | What It Does | Tech Stack |
-|---|---|---|
-| [**Finance Dashboard API**](https://github.com/abhishekratnakar31/finance-dashboard-backend) | Scalable financial backend featuring JWT auth, Role-Based Access Control (`ADMIN`, `ANALYST`, `VIEWER`), and analytics summaries | `TypeScript` `Fastify` `Prisma` `PostgreSQL` `Jest` |
-| [**Real-Time Geo-Sync**](https://github.com/abhishekratnakar31/geotracker) | High-performance Master/Follower map synchronization engine with throttled 50ms polling and sub-100ms latency | `TypeScript` `WebSockets` `Node.js` |
-| [**MilkTracker**](https://github.com/abhishekratnakar31/MilkTracker) | Decentralized dairy supply chain tracking system deployed on Flare Network (Coston2 Testnet) for immutable batch verification | `Next.js` `TypeScript` `Solidity` `Flare Network` |
-| [**Google Calendar Sync**](https://github.com/abhishekratnakar31/Google-Calendar-Sync) | OAuth2-authenticated Google Calendar API integration for automated event management | `JavaScript` `Google APIs` `OAuth 2.0` |
+<div align="center">
+  <a href="https://github.com/abhishekratnakar31/finance-dashboard-backend">
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=abhishekratnakar31&repo=finance-dashboard-backend&theme=tokyonight&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=7c3aed" alt="Finance Dashboard API" />
+  </a>
+  <a href="https://github.com/abhishekratnakar31/geotracker">
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=abhishekratnakar31&repo=geotracker&theme=tokyonight&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=7c3aed" alt="Real-Time Geo-Sync" />
+  </a>
+  <a href="https://github.com/abhishekratnakar31/MilkTracker">
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=abhishekratnakar31&repo=MilkTracker&theme=tokyonight&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=7c3aed" alt="MilkTracker" />
+  </a>
+  <a href="https://github.com/abhishekratnakar31/Google-Calendar-Sync">
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=abhishekratnakar31&repo=Google-Calendar-Sync&theme=tokyonight&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=7c3aed" alt="Google Calendar Sync" />
+  </a>
+</div>
 
 <details>
 <summary><b>📂 More Projects & UI Work</b></summary>
 <br/>
 
-| Project | Description | Tech Stack |
-|---|---|---|
-| [**Ratnakar Portfolio**](https://github.com/abhishekratnakar31/Ratnakar-Portfolio) | Personal developer portfolio showcasing projects and engineering work | `Next.js` `React` `CSS` |
-| [**MiniGame Dashboard**](https://github.com/abhishekratnakar31/miniGameDashboard) | Interactive dashboard for tracking mini-game statistics and metrics | `JavaScript` `HTML` `CSS` |
-| [**Recursive Grid**](https://github.com/abhishekratnakar31/recursive-grid) | Interactive recursive grid visualization built with TypeScript | `TypeScript` |
-| [**Journal Generator**](https://github.com/abhishekratnakar31/Journal-Generator) | Full-stack application with Python backend and modern frontend | `Python` `JavaScript` |
+<div align="center">
+  <a href="https://github.com/abhishekratnakar31/Ratnakar-Portfolio">
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=abhishekratnakar31&repo=Ratnakar-Portfolio&theme=tokyonight&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=7c3aed" alt="Ratnakar Portfolio" />
+  </a>
+  <a href="https://github.com/abhishekratnakar31/miniGameDashboard">
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=abhishekratnakar31&repo=miniGameDashboard&theme=tokyonight&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=7c3aed" alt="MiniGame Dashboard" />
+  </a>
+  <a href="https://github.com/abhishekratnakar31/recursive-grid">
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=abhishekratnakar31&repo=recursive-grid&theme=tokyonight&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=7c3aed" alt="Recursive Grid" />
+  </a>
+  <a href="https://github.com/abhishekratnakar31/Journal-Generator">
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=abhishekratnakar31&repo=Journal-Generator&theme=tokyonight&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=7c3aed" alt="Journal Generator" />
+  </a>
+</div>
 
 </details>
 
