@@ -1,8 +1,8 @@
 <!-- GitHub Profile README for Abhishek Ratnakar -->
 
-<!-- 1. TOP GIF BANNER -->
+<!-- 1. TOP BANNER -->
 <div align="center">
-  <img src="./assets/banner.gif" width="100%" alt="Header Banner GIF" />
+  <img src="./assets/banner.jpeg" width="100%" alt="Header Banner" />
 </div>
 
 <!-- 2. MOTIVATIONAL QUOTE -->
