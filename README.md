@@ -5,7 +5,7 @@
   <img src="./assets/banner.jpeg" width="100%" alt="Header Banner" />
   <br/><br/>
   <blockquote>
-    <em>"Code is never finished, it only gets better. Everything built here is driven by curiosity, persistence, and shipping real systems."</em>
+    <em>"Code is never finished, it only gets better. Everything built here is driven by curiosity, persistence, and shipping real systems. Bugs are features until proven otherwise, and opinions are welcome, preferably with a working pull request."</em>
   </blockquote>
 </div>
 
