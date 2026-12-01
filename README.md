@@ -1,32 +1,23 @@
 <!-- GitHub Profile README for Abhishek Ratnakar -->
 
-<!-- 1. TOP BANNER -->
+<!-- 1. TOP BANNER + QUOTE + BIO -->
 <div align="center">
   <img src="./assets/banner.jpeg" width="100%" alt="Header Banner" />
-</div>
-
-<!-- 2. MOTIVATIONAL QUOTE -->
-<div align="center">
-  <br/>
+  <br/><br/>
   <blockquote>
     <em>"Code is never finished, it only gets better. Everything built here is driven by curiosity, persistence, and shipping real systems."</em>
   </blockquote>
 </div>
 
----
-
-<!-- 3. PHOTO + ABOUT ME (SIDE-BY-SIDE WRAP LIKE REFERENCE) -->
-<img src="./assets/spider-man-doodle.jpeg" align="left" width="250" alt="Abhishek Ratnakar" />
-
-### Who Am I?
-
-I'm **Abhishek Ratnakar** — a curious mind with an unhealthy habit of overthinking things that probably don't need overthinking. I enjoy exploring technology, solving problems, experimenting with new ideas, and occasionally questioning why something works perfectly until I touch it.
-
-I'm always eager to learn something new, challenge myself, and understand what's happening beneath the surface rather than just making things work. I appreciate clever solutions, clean code, good design, and the occasional victory over a bug that took three hours to fix but required one missing semicolon.
-
-I believe in staying curious, building things, making mistakes, and pretending every unexpected error was part of the learning process. **Still learning, still building, and still Googling things I probably should know by now.**
-
-<br clear="left" />
+<p>
+  <sub>
+    I'm <strong>Abhishek Ratnakar</strong> — a curious mind with an unhealthy habit of overthinking things that probably don't need overthinking. I enjoy exploring technology, solving problems, experimenting with new ideas, and occasionally questioning why something works perfectly until I touch it.
+    <br/><br/>
+    I'm always eager to learn something new, challenge myself, and understand what's happening beneath the surface rather than just making things work. I appreciate clever solutions, clean code, good design, and the occasional victory over a bug that took three hours to fix but required one missing semicolon.
+    <br/><br/>
+    I believe in staying curious, building things, making mistakes, and pretending every unexpected error was part of the learning process. <strong>Still learning, still building, and still Googling things I probably should know by now.</strong>
+  </sub>
+</p>
 
 ---
 
@@ -122,22 +113,4 @@ I believe in staying curious, building things, making mistakes, and pretending e
   <a href="https://github.com/abhishekratnakar31?tab=repositories" target="_blank">
     <img src="https://img.shields.io/badge/Explore_All_Repositories_%E2%86%92-1f6feb?style=for-the-badge&logo=github&logoColor=white" alt="Explore All Repositories" />
   </a>
-</div>
-
----
-
-<!-- 7. GITHUB ANALYTICS -->
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<p>
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=abhishekratnakar31&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" height="170" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=abhishekratnakar31&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" height="170" />
-</p>
-
-<p>
-  <img src="https://streak-stats.demolab.com/?user=abhishekratnakar31&theme=tokyonight&hide_border=true&background=0d1117" alt="Streak Stats" />
-</p>
-
 </div>
