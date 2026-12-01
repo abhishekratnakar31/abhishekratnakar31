@@ -33,6 +33,16 @@
 
 ---
 
+<!-- EXPERIENCE -->
+## 💼 Experience
+
+**SDE Intern — Forzeo Analytics**
+- **GA4 Conversational Chatbot:** Architected a Gemini SDK + function-calling chatbot for natural-language GA4 queries, auto-filtering AI search traffic (ChatGPT, Claude, Perplexity) with real-time GEO charts.
+- **WordPress Publishing Connector:** Built a secure REST API v2 integration with a custom Markdown-to-HTML parser, fallback permalink routing, and automated Slack alert logs.
+- **UI & Admin Upgrades:** Shipped adaptive dark mode with the CSS View Transitions API, spreadsheet-style admin user management, user journey tracking, and standardized QA workflows.
+
+---
+
 <!-- 5. TECH STACK & TECHNOLOGIES USED -->
 ## 🛠️ Tech Stack & Technologies
 
