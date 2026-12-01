@@ -11,7 +11,7 @@
 
 <p>
   <sub>
-    I'm <strong>Abhishek Ratnakar</strong> — a curious mind with an unhealthy habit of overthinking things that probably don't need overthinking. I enjoy exploring technology, solving problems, experimenting with new ideas, and occasionally questioning why something works perfectly until I touch it.I'm always eager to learn something new, challenge myself, and understand what's happening beneath the surface rather than just making things work. I appreciate clever solutions, clean code, good design, and the occasional victory over a bug that took three hours to fix but required one missing semicolon.I believe in staying curious, building things, making mistakes, and pretending every unexpected error was part of the learning process. <strong>Still learning, still building, and still Googling things I probably should know by now.</strong>
+    HIIIIIIIIIIIIII, I'm <strong>Abhishek Ratnakar</strong> — a curious mind with an unhealthy habit of overthinking things that probably don't need overthinking. I enjoy exploring technology, solving problems, experimenting with new ideas, and occasionally questioning why something works perfectly until I touch it.I'm always eager to learn something new, challenge myself, and understand what's happening beneath the surface rather than just making things work. I appreciate clever solutions, clean code, good design, and the occasional victory over a bug that took three hours to fix but required one missing semicolon.I believe in staying curious, building things, making mistakes, and pretending every unexpected error was part of the learning process. <strong>Still learning, still building, and still Googling things I probably should know by now.</strong>
   </sub>
 </p>
 
