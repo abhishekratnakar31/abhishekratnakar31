@@ -34,7 +34,7 @@
 ---
 
 <!-- EXPERIENCE -->
-## 💼 Experience
+## Internships
 
 **SDE Intern — Forzeo Analytics**
 - **GA4 Conversational Chatbot:** Architected a Gemini SDK + function-calling chatbot for natural-language GA4 queries, auto-filtering AI search traffic (ChatGPT, Claude, Perplexity) with real-time GEO charts.
@@ -43,32 +43,10 @@
 
 ---
 
-<!-- 5. TECH STACK & TECHNOLOGIES USED -->
-## 🛠️ Tech Stack & Technologies
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=ts,py,js,nodejs,fastapi,express,nextjs,react,tailwind,postgres,prisma,firebase,pytorch,docker,git&perline=8" />
-
-<br/><br/>
-
-![Fastify](https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white)
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=black)
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-![Zod](https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
-![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-</div>
-
----
 
 <!-- 6. FEATURED PROJECTS -->
-## 🚀 Featured Projects
+## Work
 
 <table>
   <tr>
